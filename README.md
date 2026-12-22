@@ -39,7 +39,7 @@ The model calls live in plain sight so they are easy to inspect:
 | --- | --- |
 | Multimodal client (image + JSON schema) | [`src/lib/gemma-client.ts`](src/lib/gemma-client.ts) |
 | Analyze endpoint | [`src/app/api/analyze/route.ts`](src/app/api/analyze/route.ts) |
-| Notice Q&A endpoint | `src/app/api/ask` |
+| Notice Q&A endpoint | [`src/app/api/ask/route.ts`](src/app/api/ask/route.ts) |
 | Live model attribution (model ID + latency) | [`src/components/ModelBadge.tsx`](src/components/ModelBadge.tsx) |
 
 - Uses the official `@google/genai` SDK.
